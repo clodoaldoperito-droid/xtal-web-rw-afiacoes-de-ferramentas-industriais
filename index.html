@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RW Afiações de Ferramentas Industriais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fundo: #0a0a0a;
+            --texto: #e0e0e0;
+            --titulo: #ffffff;
+            --acentos: #3b82f6;
+            --borda: #333;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--fundo);
+            color: var(--texto);
+        }
+        h1, h2, h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--titulo);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .hero {
+            background-color: var(--fundo);
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .diferenciais {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 50px 0;
+        }
+        .diferencial {
+            background-color: var(--fundo);
+            padding: 20px;
+            border: 1px solid var(--borda);
+            margin: 10px;
+            width: calc(33.33% - 20px);
+            backdrop-filter: blur(10px);
+        }
+        .diferencial h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .mapa {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+        }
+        .mapa iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 1px solid var(--borda);
+        }
+        .contato {
+            margin: 50px 0;
+            text-align: center;
+        }
+        .contato p {
+            margin-bottom: 20px;
+        }
+        .footer {
+            background-color: var(--fundo);
+            padding: 20px;
+            text-align: center;
+            color: var(--texto);
+        }
+        @media (max-width: 768px) {
+            .diferencial {
+                width: calc(50% - 20px);
+            }
+        }
+        @media (max-width: 480px) {
+            .diferencial {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>RW Afiações de Ferramentas Industriais</h1>
+            <p>Tornearia de alta precisão em Mogi Mirim</p>
+        </div>
+        <div class="diferenciais">
+            <div class="diferencial">
+                <h2>Precisão</h2>
+                <p>Nossa equipe é treinada para garantir a precisão em todos os serviços</p>
+            </div>
+            <div class="diferencial">
+                <h2>Equipamentos Modernos</h2>
+                <p>Utilizamos equipamentos de última geração para garantir a qualidade dos serviços</p>
+            </div>
+            <div class="diferencial">
+                <h2>Pontualidade</h2>
+                <p>Nos comprometemos a entregar os serviços no prazo estabelecido</p>
+            </div>
+        </div>
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps/embed?place_id=ChIJb1xL5Y6iC4cR5W7uLjA1g" frameborder="0" style="border:0" allowfullscreen></iframe>
+        </div>
+        <div class="contato">
+            <p>Entre em contato conosco:</p>
+            <p>Mogi Mirim</p>
+        </div>
+        <div class="footer">
+            Arquitetura Digital por XTAL Group - Soluções Forenses Industriais
+        </div>
+    </div>
+</body>
+</html>
